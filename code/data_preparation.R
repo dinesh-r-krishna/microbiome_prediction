@@ -115,6 +115,5 @@ Poaceae <- unique (grep(paste(Poaceae_matches,collapse="|"), row.names(X), value
 Fabaceae_matches = c("Medicago", "Phaseolus", "Pisum", "Vicia")
 Fabaceae <- unique (grep(paste(Fabaceae_matches,collapse="|"), row.names(X), value=TRUE))
 
-Remaining <- rownames(X)[!(rownames(X) %in% c(Brassica, Poaceae))]
 
 

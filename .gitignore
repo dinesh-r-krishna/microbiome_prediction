@@ -1,0 +1,32 @@
+# R workspace and history
+.RData
+.Rhistory
+.Rproj.user/
+
+# OS files
+Thumbs.db
+.DS_Store
+~$*
+~WRL*
+
+# Large binary formats (submit to journal, not GitHub)
+*.tiff
+*.tif
+
+# Word documents (manuscript managed separately)
+*.docx
+*.xlsx
+
+# IDE
+*.code-workspace
+
+# Internal/private
+Prompts/
+Backup/
+Manuscript_revision_files/
+Manuscript_current_figures/
+revision_outputs/response_text/
+revision_outputs/Final_response_files/
+revision_outputs/*.md
+revision_outputs/scripts/*.ps1
+revision_outputs/scripts/*.txt

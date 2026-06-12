@@ -1,0 +1,62 @@
+Species,Genus,Family_group,Is_Oryza,Is_Poaceae,Is_Brassica,Included_full_dataset,Included_after_Oryza_exclusion,n_samples
+Alliaria petiolata,Alliaria,Brassicaceae,FALSE,FALSE,TRUE,TRUE,TRUE,8
+Arabidopsis thaliana,Arabidopsis,Brassicaceae,FALSE,FALSE,TRUE,TRUE,TRUE,10
+Astrantia major,Astrantia,Other/Remaining,FALSE,FALSE,FALSE,TRUE,TRUE,4
+Avena sativa,Avena,Poaceae (non-Oryza),FALSE,TRUE,FALSE,TRUE,TRUE,3
+Barbarea vulgaris ,Barbarea,Brassicaceae,FALSE,FALSE,TRUE,TRUE,TRUE,2
+Berteroa incana,Berteroa,Other/Remaining,FALSE,FALSE,FALSE,TRUE,TRUE,2
+Brassica napus,Brassica,Brassicaceae,FALSE,FALSE,TRUE,TRUE,TRUE,350
+Brassica nigra,Brassica,Brassicaceae,FALSE,FALSE,TRUE,TRUE,TRUE,2
+Brassica oleracea var. botrytis,Brassica,Brassicaceae,FALSE,FALSE,TRUE,TRUE,TRUE,2
+Brassica oleracea var. capitata,Brassica,Brassicaceae,FALSE,FALSE,TRUE,TRUE,TRUE,28
+Brassica oleracea var. italica,Brassica,Brassicaceae,FALSE,FALSE,TRUE,TRUE,TRUE,2
+Brassica rapa,Brassica,Brassicaceae,FALSE,FALSE,TRUE,TRUE,TRUE,8
+Capsella bursa-pastoris,Capsella,Brassicaceae,FALSE,FALSE,TRUE,TRUE,TRUE,4
+Cardamine hirsuta,Cardamine,Brassicaceae,FALSE,FALSE,TRUE,TRUE,TRUE,3
+Cucumis melo,Cucumis,Other/Remaining,FALSE,FALSE,FALSE,TRUE,TRUE,10
+Daucus carota,Daucus,Other/Remaining,FALSE,FALSE,FALSE,TRUE,TRUE,4
+Elymus dahuricus,Elymus,Poaceae (non-Oryza),FALSE,TRUE,FALSE,TRUE,TRUE,3
+Elymus sibiricus,Elymus,Poaceae (non-Oryza),FALSE,TRUE,FALSE,TRUE,TRUE,3
+Erophila verna ,Erophila,Brassicaceae,FALSE,FALSE,TRUE,TRUE,TRUE,4
+Eruca vesicaria,Eruca,Brassicaceae,FALSE,FALSE,TRUE,TRUE,TRUE,2
+Euphrasia rostkoviana,Euphrasia,Other/Remaining,FALSE,FALSE,FALSE,TRUE,TRUE,4
+Festuca rubra,Festuca,Poaceae (non-Oryza),FALSE,TRUE,FALSE,TRUE,TRUE,6
+Gentiana asclepiadea,Gentiana,Other/Remaining,FALSE,FALSE,FALSE,TRUE,TRUE,4
+Gentianella germanica,Gentianella,Other/Remaining,FALSE,FALSE,FALSE,TRUE,TRUE,4
+Helianthus annuus,Helianthus,Other/Remaining,FALSE,FALSE,FALSE,TRUE,TRUE,18
+Heliosperma alpestre,Heliosperma,Other/Remaining,FALSE,FALSE,FALSE,TRUE,TRUE,4
+Lolium arundinaceum,Lolium,Poaceae (non-Oryza),FALSE,TRUE,FALSE,TRUE,TRUE,2
+Lolium perenne,Lolium,Poaceae (non-Oryza),FALSE,TRUE,FALSE,TRUE,TRUE,16
+Medicago sativa,Medicago,Fabaceae,FALSE,FALSE,FALSE,TRUE,TRUE,1
+Medicago truncatula,Medicago,Fabaceae,FALSE,FALSE,FALSE,TRUE,TRUE,1
+Nicotiana tabacum,Nicotiana,Other/Remaining,FALSE,FALSE,FALSE,TRUE,TRUE,20
+Oryza alta,Oryza,Poaceae (Oryza),TRUE,TRUE,FALSE,TRUE,FALSE,1
+Oryza australiensis,Oryza,Poaceae (Oryza),TRUE,TRUE,FALSE,TRUE,FALSE,1
+Oryza barthii,Oryza,Poaceae (Oryza),TRUE,TRUE,FALSE,TRUE,FALSE,1
+Oryza brachyantha,Oryza,Poaceae (Oryza),TRUE,TRUE,FALSE,TRUE,FALSE,2
+Oryza glaberrima,Oryza,Poaceae (Oryza),TRUE,TRUE,FALSE,TRUE,FALSE,1
+Oryza glumipatula,Oryza,Poaceae (Oryza),TRUE,TRUE,FALSE,TRUE,FALSE,2
+Oryza grandiglumis,Oryza,Poaceae (Oryza),TRUE,TRUE,FALSE,TRUE,FALSE,2
+Oryza granulata,Oryza,Poaceae (Oryza),TRUE,TRUE,FALSE,TRUE,FALSE,1
+Oryza latifolia,Oryza,Poaceae (Oryza),TRUE,TRUE,FALSE,TRUE,FALSE,1
+Oryza longiglumis,Oryza,Poaceae (Oryza),TRUE,TRUE,FALSE,TRUE,FALSE,1
+Oryza longistaminata,Oryza,Poaceae (Oryza),TRUE,TRUE,FALSE,TRUE,FALSE,1
+Oryza meridionalis,Oryza,Poaceae (Oryza),TRUE,TRUE,FALSE,TRUE,FALSE,2
+Oryza officinalis,Oryza,Poaceae (Oryza),TRUE,TRUE,FALSE,TRUE,FALSE,1
+Oryza punctata,Oryza,Poaceae (Oryza),TRUE,TRUE,FALSE,TRUE,FALSE,2
+Oryza rhizomatis,Oryza,Poaceae (Oryza),TRUE,TRUE,FALSE,TRUE,FALSE,1
+Oryza ridleyi,Oryza,Poaceae (Oryza),TRUE,TRUE,FALSE,TRUE,FALSE,1
+Oryza rufipogon,Oryza,Poaceae (Oryza),TRUE,TRUE,FALSE,TRUE,FALSE,2
+Oryza sativa,Oryza,Poaceae (Oryza),TRUE,TRUE,FALSE,TRUE,FALSE,87
+Parnassia palustris,Parnassia,Other/Remaining,FALSE,FALSE,FALSE,TRUE,TRUE,4
+Phaseolus vulgaris,Phaseolus,Fabaceae,FALSE,FALSE,FALSE,TRUE,TRUE,176
+Phelipanche ramosa,Phelipanche,Other/Remaining,FALSE,FALSE,FALSE,TRUE,TRUE,76
+Pisum sativum,Pisum,Fabaceae,FALSE,FALSE,FALSE,TRUE,TRUE,5
+Quercus robur,Quercus,Other/Remaining,FALSE,FALSE,FALSE,TRUE,TRUE,30
+Raphanus sativus,Raphanus,Brassicaceae,FALSE,FALSE,TRUE,TRUE,TRUE,203
+Rhinanthus glacialis,Rhinanthus,Other/Remaining,FALSE,FALSE,FALSE,TRUE,TRUE,4
+Rorripa sylvestris,Rorripa,Other/Remaining,FALSE,FALSE,FALSE,TRUE,TRUE,2
+Scabiosa lucida,Scabiosa,Other/Remaining,FALSE,FALSE,FALSE,TRUE,TRUE,4
+Sinapis arvensis,Sinapis,Brassicaceae,FALSE,FALSE,TRUE,TRUE,TRUE,3
+Solanum lycopersicum,Solanum,Other/Remaining,FALSE,FALSE,FALSE,TRUE,TRUE,28
+Vicia villosa,Vicia,Fabaceae,FALSE,FALSE,FALSE,TRUE,TRUE,2

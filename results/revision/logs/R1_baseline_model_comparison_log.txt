@@ -1,0 +1,25 @@
+Run: 2026-05-15 20:13:36.437632
+Species: 61, OTUs: 372
+Groups: Brassica=15, Poaceae=24, Fabaceae=5, Other=17
+All-Neighbour KNN identical to Global Mean: TRUE
+
+=== RESULTS ===
+Global Mean:       0.4180 ± 0.0944
+All-Neighbour KNN: 0.4180 ± 0.0944 (identical to Global Mean: TRUE)
+Family Mean:       0.3116 ± 0.1342 (61 same-family, 0 fallback)
+Euclidean KNN k=5: 0.3021 ± 0.2068
+HD-KNN k=5 fixed:  0.2695 ± 0.1790 (sanity check)
+Permuted null:     0.4562 ± 0.0135 (p=0.0000)
+HD-KNN (bmr):      0.2757 ± 0.1712
+HD-GPR (bmr):      0.2805 ± 0.1800
+HD-SVR (bmr):      0.2989 ± 0.1935
+
+=== STATISTICAL TESTS ===
+HD-KNN (tuned) vs Global Mean: delta=0.1422, wins=51/61 (83.6%), p=1.147e-08
+HD-KNN (tuned) vs Family Mean: delta=0.0359, wins=38/61 (62.3%), p=0.01424
+HD-KNN (tuned) vs Euclidean KNN (k=5): delta=0.0263, wins=36/61 (59.0%), p=0.03245
+HD-GPR (tuned) vs Global Mean: delta=0.1375, wins=49/61 (80.3%), p=8.856e-08
+HD-GPR (tuned) vs Family Mean: delta=0.0311, wins=39/61 (63.9%), p=0.06302
+HD-SVR (tuned) vs Global Mean: delta=0.1191, wins=46/61 (75.4%), p=9.576e-07
+HD-SVR (tuned) vs Family Mean: delta=0.0127, wins=37/61 (60.7%), p=0.1643
+HD-KNN (k=5 fixed) vs Permuted HD-KNN (100 perms): delta=0.1867, wins=100/100 (100.0%), p=0

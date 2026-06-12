@@ -1,0 +1,124 @@
+S7 JSD SENSITIVITY FIX LOG
+Generated: 2026-05-15
+Script: revision_outputs/scripts/R1_R5_otu_filter_sensitivity.R (Section 10)
+
+=============================================================================
+FAILURE DIAGNOSIS
+=============================================================================
+
+WHAT FAILED:
+  S7_jsd_sensitivity.csv was written by the ORIGINAL Section 10 code.
+  The output was structurally valid but scientifically incorrect because
+  of two compounding problems.
+
+PROBLEM 1: Conceptually wrong JSD direction (column-wise vs row-wise)
+  The original code computed JSD per OTU (column), treating the OTU's
+  abundance across 61 species as a "distribution":
+    jsd_per_otu_knn[i] = JSD(pred_for_OTU_i_across_species,
+                              truth_for_OTU_i_across_species)
+  This is NOT how JSD is used in the original analysis. In
+  analysis_sec_4_2_comp.R, JSD is computed per species (row):
+    jsd_per_species[s] = JSD(pred_OTU_profile_for_species_s,
+                              truth_OTU_profile_for_species_s)
+  The column-wise approach conflates different OTUs' prediction errors
+  across species into a single number per OTU, which cannot be meaningfully
+  averaged to get a "performance at threshold X" statistic.
+
+PROBLEM 2: Column name mismatch
+  extract_result_data() returns columns named: row_ids, V1, V2, ..., V372
+  (generic data.frame column names).
+  The sensitivity sweep used `names(jsd_per_otu_knn) <- colnames(Y)` to
+  assign true OTU IDs, and then `otu_ids_filter %in% names(jsd_per_otu_knn)`
+  for the intersection. This naming step was logically correct for Problem 1's
+  approach, but the underlying JSD computation was wrong regardless.
+
+CONFIRMED BY USER (RStudio testing 2026-05-15):
+  # User's working fix:
+  pred_knn  <- as.data.frame(data_response_knn[, -1])
+  truth_knn <- as.data.frame(data_truth_knn[, -1])
+  colnames(pred_knn)  <- colnames(Y)
+  colnames(truth_knn) <- colnames(Y)
+  rownames(pred_knn)  <- data_response_knn$row_ids
+  rownames(truth_knn) <- data_truth_knn$row_ids
+  # JSD for first species using all 372 OTUs = 0.1689266
+
+=============================================================================
+FIX APPLIED
+=============================================================================
+
+DATE: 2026-05-15
+TARGET FILE: revision_outputs/scripts/R1_R5_otu_filter_sensitivity.R Section 10
+
+1. Renamed output objects to _raw suffix to avoid overwriting working objects:
+     data_response_knn_raw <- extract_result_data(bmr, 1, "response")
+     data_truth_knn_raw    <- extract_result_data(bmr, 1, "truth")
+
+2. Applied user's column-rename fix:
+     pred_knn  <- as.data.frame(data_response_knn_raw[, -1])
+     truth_knn <- as.data.frame(data_truth_knn_raw[, -1])
+     colnames(pred_knn)  <- colnames(Y)
+     colnames(truth_knn) <- colnames(Y)
+     rownames(pred_knn)  <- as.character(data_response_knn_raw$row_ids)
+     rownames(truth_knn) <- as.character(data_truth_knn_raw$row_ids)
+
+3. Added verification check:
+     jsd_test should equal ~0.1689266 (user-confirmed value for species 1)
+
+4. Changed JSD computation from column-wise to row-wise via helper function:
+     jsd_for_species_subset(pred_mat, truth_mat, otu_ids) {
+       # For each species s: JSD(pred_profile_s[otu_ids], truth_profile_s[otu_ids])
+     }
+
+5. Added Threshold_comparability column and N_species_evaluated column.
+
+6. Outputs now write to FIXED filenames:
+     S7_jsd_sensitivity_FIXED.csv
+     S1f_jsd_sensitivity_FIXED.pdf
+   Original S7_jsd_sensitivity.csv left unchanged (records the failed run).
+
+=============================================================================
+KNOWN LIMITATION (still present after fix)
+=============================================================================
+Thresholds > 0.5 (0.6, 0.7, 0.8, 1.0) retain OTUs beyond the original 372.
+Those additional OTUs have no predictions in bmr_22052025.RData.
+N_OTUs_evaluated will equal N_OTUs_evaluated at threshold 0.5 (= 372).
+Mean_JSD_KNN at thresholds > 0.5 will therefore be IDENTICAL to the
+manuscript threshold, which must be stated explicitly in the manuscript.
+The Threshold_comparability column documents this.
+
+To evaluate performance on newly-admitted OTUs, the full benchmark would need
+to be re-run with the extended OTU set — this is computationally equivalent to
+re-running the original analysis and is NOT part of the current revision.
+
+=============================================================================
+RE-RUN INSTRUCTIONS
+=============================================================================
+In RStudio, with working directory = microbiome_prediction-main/:
+
+  # If objects not in memory:
+  source("code/required_packages.R")
+  source("code/helper_functions.R")
+  source("code/data_preparation.R")
+
+  # Then run only Section 10 of the fixed script:
+  source("../revision_outputs/scripts/R1_R5_otu_filter_sensitivity.R")
+
+  # Verify outputs exist:
+  file.exists("../revision_outputs/tables/S7_jsd_sensitivity_FIXED.csv")   # TRUE
+  file.exists("../revision_outputs/figures/S1f_jsd_sensitivity_FIXED.pdf") # TRUE
+
+EXPECTED OUTPUT (S7_jsd_sensitivity_FIXED.csv columns):
+  CV_threshold | N_OTUs_retained_by_filter | N_OTUs_evaluated |
+  Threshold_comparability | Mean_JSD_KNN | SD_JSD_KNN | N_species_evaluated
+
+EXPECTED VALUES (N_OTUs_retained_by_filter column, confirmed from RStudio run):
+  0.2 -> 180
+  0.3 -> 255
+  0.4 -> 317
+  0.5 -> 372
+  0.6 -> 414
+  0.7 -> 469
+  0.8 -> 544
+  1.0 -> 652
+
+STATUS: PENDING RE-RUN to generate actual JSD values

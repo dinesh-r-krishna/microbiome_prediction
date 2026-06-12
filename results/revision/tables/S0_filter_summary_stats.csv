@@ -1,0 +1,11 @@
+"Statistic","Value"
+"Total OTUs before filtering",11739
+"OTUs retained at CV < 0.5 (manuscript)",372
+"OTUs discarded",11367
+"% total sequencing reads in retained OTUs",64.58
+"% total sequencing reads in discarded OTUs",35.42
+"Core OTUs (≥80% prevalence) in retained set",0
+"Core OTUs (≥80% prevalence) in discarded set",0
+"Fisher test: core enrichment in retained (p-value)",1
+"Pseudomonas OTUs in retained set",21
+"Pseudomonas OTUs in discarded set",223

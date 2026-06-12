@@ -1,0 +1,8 @@
+"Group","N_species","Pct_of_total","Pct_within_Poaceae","Note"
+"Brassicaceae/Brassica group",15,24.6,NA,"10 genera: Alliaria Arabidopsis Barbarea Brassica Capsella Cardamine Erophila Eruca Raphanus Sinapis"
+"Poaceae (total)",24,39.3,100,"Avena Elymus Festuca Lolium + Oryza"
+"  Oryza (within Poaceae)",18,29.5,75,"18 Oryza species — dominant genus in dataset"
+"  Non-Oryza Poaceae",6,9.8,25,"Avena Elymus(x2) Festuca Lolium(x2)"
+"Fabaceae",5,8.2,NA,"Medicago(x2) Phaseolus Pisum Vicia"
+"Other/Remaining",17,27.9,NA,"17 species from 10+ families; most with 1-2 representatives"
+"TOTAL",61,100,NA,""

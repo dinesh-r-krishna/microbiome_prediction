@@ -1,0 +1,9 @@
+"CV_threshold","N_OTUs_retained_by_filter","N_OTUs_evaluated","Threshold_comparability","Mean_JSD_KNN","SD_JSD_KNN","N_species_evaluated"
+0.2,180,180,"Subset of original 372",0.2534,0.1749,61
+0.3,255,255,"Subset of original 372",0.2641,0.1723,61
+0.4,317,317,"Subset of original 372",0.2691,0.1724,61
+0.5,372,372,"Subset of original 372",0.2757,0.1712,61
+0.6,414,372,"Same 372 OTUs as manuscript (no new OTUs evaluable)",0.2757,0.1712,61
+0.7,469,372,"Same 372 OTUs as manuscript (no new OTUs evaluable)",0.2757,0.1712,61
+0.8,544,372,"Same 372 OTUs as manuscript (no new OTUs evaluable)",0.2757,0.1712,61
+1,652,372,"Same 372 OTUs as manuscript (no new OTUs evaluable)",0.2757,0.1712,61

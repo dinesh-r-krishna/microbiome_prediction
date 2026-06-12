@@ -1,0 +1,17 @@
+Run: 2026-05-18 10:35:14.672848
+Total species: 61 | OTUs: 372
+Brassicaceae/Brassica group: 15
+Poaceae: 24 total | Oryza: 18 | non-Oryza: 6
+Fabaceae: 5 | Other: 17
+Oryza % of Poaceae: 75.0% | Oryza % of all: 29.5%
+
+=== GROUP PERFORMANCE (HD-KNN) ===
+1. Full dataset (n=61)                        0.2757 ± 0.1712
+2. Oryza only (n=18)                          0.1573 ± 0.1228
+3. Poaceae full (n=24)                        0.1785 ± 0.1242
+4. Poaceae excl. Oryza (n=6)                  0.2422 ± 0.1150
+5. Brassicaceae/Brassica (n=15)               0.1729 ± 0.0395
+6. Brassica+Poaceae full (n=39)               0.1764 ± 0.0996
+7. Brassica+Poaceae excl. Oryza (n=21)        0.1927 ± 0.0737
+8. Non-Oryza dataset (n=43)                   0.3253 ± 0.1651
+9. Other/Remaining (n=22)                     0.4519 ± 0.1222

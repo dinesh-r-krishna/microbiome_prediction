@@ -1,0 +1,3 @@
+"Set","N_OTUs","Total_reads","Pct_total_reads","Median_reads_per_OTU","Mean_reads_per_OTU"
+"Retained (n=372)",372,29594386,64.58,3781,79554.8
+"Discarded (n=11,367)",11367,16230644,35.42,97,1427.9

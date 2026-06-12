@@ -1,0 +1,5 @@
+analysis,definition,threshold_prevalence_pct,threshold_abundance_pct,retained_OTUs_meeting_threshold,discarded_OTUs_meeting_threshold,result,interpretation
+Strict core (paper definition),>0.1% rel. abund in >=80% samples,80,0.1,0,0,"0 core OTUs in either set","No OTU is universally dominant across 80% of samples — consistent with a diverse seed microbiome with high host-specificity. This strict definition is appropriate for universal core detection but not suitable for enrichment testing here."
+Relaxed core test A,>0.01% rel. abund in >=50% samples,50,0.01,[PENDING_RERUN],[PENDING_RERUN],[PENDING_RERUN],[PENDING_RERUN]
+Relaxed core test B,>0.01% rel. abund in >=30% samples,30,0.01,[PENDING_RERUN],[PENDING_RERUN],[PENDING_RERUN],[PENDING_RERUN]
+Note,,,,,,,"The strict definition (>0.1% in >=80%) correctly reflects ecological reality for this multi-host multi-study dataset: no single OTU dominates across 80% of all samples from 61 plant species. Authors should NOT claim core enrichment. Instead report: the filtered OTUs show significantly higher read coverage (64.58% of all reads from 3.2% of OTU richness) as the evidence of ecological relevance."

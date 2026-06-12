@@ -1,0 +1,62 @@
+"Species","Genus","Family_group","Is_Oryza","Is_Poaceae","Is_Brassica","Included_full_dataset","Included_after_Oryza_exclusion","n_samples","JSD_HDKNN","JSD_HDGPR","JSD_HDSVR"
+"Alliaria petiolata","Alliaria","Brassicaceae/Brassica",FALSE,FALSE,TRUE,TRUE,TRUE,8,0.1689,0.1457,0.1492
+"Arabidopsis thaliana","Arabidopsis","Brassicaceae/Brassica",FALSE,FALSE,TRUE,TRUE,TRUE,10,0.1387,0.1583,0.1538
+"Astrantia major","Astrantia","Other/Remaining",FALSE,FALSE,FALSE,TRUE,TRUE,4,0.3721,0.5081,0.553
+"Avena sativa","Avena","Poaceae (non-Oryza)",FALSE,TRUE,FALSE,TRUE,TRUE,3,0.2975,0.4376,0.5821
+"Barbarea vulgaris ","Barbarea","Brassicaceae/Brassica",FALSE,FALSE,TRUE,TRUE,TRUE,2,0.1723,0.1685,0.1376
+"Berteroa incana","Berteroa","Other/Remaining",FALSE,FALSE,FALSE,TRUE,TRUE,2,0.2672,0.2464,0.2299
+"Brassica napus","Brassica","Brassicaceae/Brassica",FALSE,FALSE,TRUE,TRUE,TRUE,350,0.1533,0.1536,0.1345
+"Brassica nigra","Brassica","Brassicaceae/Brassica",FALSE,FALSE,TRUE,TRUE,TRUE,2,0.1484,0.1214,0.1146
+"Brassica oleracea var. botrytis","Brassica","Brassicaceae/Brassica",FALSE,FALSE,TRUE,TRUE,TRUE,2,0.2648,0.3595,0.38
+"Brassica oleracea var. capitata","Brassica","Brassicaceae/Brassica",FALSE,FALSE,TRUE,TRUE,TRUE,28,0.11,0.1992,0.2129
+"Brassica oleracea var. italica","Brassica","Brassicaceae/Brassica",FALSE,FALSE,TRUE,TRUE,TRUE,2,0.223,0.2633,0.2351
+"Brassica rapa","Brassica","Brassicaceae/Brassica",FALSE,FALSE,TRUE,TRUE,TRUE,8,0.1376,0.1973,0.1926
+"Capsella bursa-pastoris","Capsella","Brassicaceae/Brassica",FALSE,FALSE,TRUE,TRUE,TRUE,4,0.1941,0.178,0.1605
+"Cardamine hirsuta","Cardamine","Brassicaceae/Brassica",FALSE,FALSE,TRUE,TRUE,TRUE,3,0.1983,0.1697,0.1812
+"Cucumis melo","Cucumis","Other/Remaining",FALSE,FALSE,FALSE,TRUE,TRUE,10,0.6047,0.5759,0.5875
+"Daucus carota","Daucus","Other/Remaining",FALSE,FALSE,FALSE,TRUE,TRUE,4,0.5974,0.565,0.5677
+"Elymus dahuricus","Elymus","Poaceae (non-Oryza)",FALSE,TRUE,FALSE,TRUE,TRUE,3,0.3409,0.2157,0.4336
+"Elymus sibiricus","Elymus","Poaceae (non-Oryza)",FALSE,TRUE,FALSE,TRUE,TRUE,3,0.3913,0.2557,0.5275
+"Erophila verna ","Erophila","Brassicaceae/Brassica",FALSE,FALSE,TRUE,TRUE,TRUE,4,0.1515,0.1414,0.1323
+"Eruca vesicaria","Eruca","Brassicaceae/Brassica",FALSE,FALSE,TRUE,TRUE,TRUE,2,0.2005,0.2329,0.2254
+"Euphrasia rostkoviana","Euphrasia","Other/Remaining",FALSE,FALSE,FALSE,TRUE,TRUE,4,0.4576,0.4341,0.5015
+"Festuca rubra","Festuca","Poaceae (non-Oryza)",FALSE,TRUE,FALSE,TRUE,TRUE,6,0.1456,0.0958,0.2498
+"Gentiana asclepiadea","Gentiana","Other/Remaining",FALSE,FALSE,FALSE,TRUE,TRUE,4,0.3194,0.2171,0.2969
+"Gentianella germanica","Gentianella","Other/Remaining",FALSE,FALSE,FALSE,TRUE,TRUE,4,0.3722,0.2296,0.2934
+"Helianthus annuus","Helianthus","Other/Remaining",FALSE,FALSE,FALSE,TRUE,TRUE,18,0.468,0.5137,0.5587
+"Heliosperma alpestre","Heliosperma","Other/Remaining",FALSE,FALSE,FALSE,TRUE,TRUE,4,0.4907,0.4214,0.5417
+"Lolium arundinaceum","Lolium","Poaceae (non-Oryza)",FALSE,TRUE,FALSE,TRUE,TRUE,2,0.1531,0.1528,0.2912
+"Lolium perenne","Lolium","Poaceae (non-Oryza)",FALSE,TRUE,FALSE,TRUE,TRUE,16,0.1248,0.0931,0.1929
+"Medicago sativa","Medicago","Fabaceae",FALSE,FALSE,FALSE,TRUE,TRUE,1,0.5236,0.6399,0.643
+"Medicago truncatula","Medicago","Fabaceae",FALSE,FALSE,FALSE,TRUE,TRUE,1,0.5219,0.5281,0.6078
+"Nicotiana tabacum","Nicotiana","Other/Remaining",FALSE,FALSE,FALSE,TRUE,TRUE,20,0.581,0.5235,0.5576
+"Oryza alta","Oryza","Poaceae (Oryza)",TRUE,TRUE,FALSE,TRUE,FALSE,1,0.0508,0.0614,0.0821
+"Oryza australiensis","Oryza","Poaceae (Oryza)",TRUE,TRUE,FALSE,TRUE,FALSE,1,0.0603,0.1156,0.0693
+"Oryza barthii","Oryza","Poaceae (Oryza)",TRUE,TRUE,FALSE,TRUE,FALSE,1,0.1929,0.1567,0.1287
+"Oryza brachyantha","Oryza","Poaceae (Oryza)",TRUE,TRUE,FALSE,TRUE,FALSE,2,0.2852,0.4355,0.3618
+"Oryza glaberrima","Oryza","Poaceae (Oryza)",TRUE,TRUE,FALSE,TRUE,FALSE,1,0.5558,0.5361,0.5434
+"Oryza glumipatula","Oryza","Poaceae (Oryza)",TRUE,TRUE,FALSE,TRUE,FALSE,2,0.1569,0.2182,0.2062
+"Oryza grandiglumis","Oryza","Poaceae (Oryza)",TRUE,TRUE,FALSE,TRUE,FALSE,2,0.0575,0.0683,0.096
+"Oryza granulata","Oryza","Poaceae (Oryza)",TRUE,TRUE,FALSE,TRUE,FALSE,1,0.1636,0.2245,0.2153
+"Oryza latifolia","Oryza","Poaceae (Oryza)",TRUE,TRUE,FALSE,TRUE,FALSE,1,0.0955,0.0732,0.047
+"Oryza longiglumis","Oryza","Poaceae (Oryza)",TRUE,TRUE,FALSE,TRUE,FALSE,1,0.3003,0.4351,0.307
+"Oryza longistaminata","Oryza","Poaceae (Oryza)",TRUE,TRUE,FALSE,TRUE,FALSE,1,0.1684,0.1671,0.1121
+"Oryza meridionalis","Oryza","Poaceae (Oryza)",TRUE,TRUE,FALSE,TRUE,FALSE,2,0.1696,0.2963,0.1821
+"Oryza officinalis","Oryza","Poaceae (Oryza)",TRUE,TRUE,FALSE,TRUE,FALSE,1,0.0705,0.0572,0.043
+"Oryza punctata","Oryza","Poaceae (Oryza)",TRUE,TRUE,FALSE,TRUE,FALSE,2,0.0952,0.1325,0.1033
+"Oryza rhizomatis","Oryza","Poaceae (Oryza)",TRUE,TRUE,FALSE,TRUE,FALSE,1,0.0754,0.0857,0.075
+"Oryza ridleyi","Oryza","Poaceae (Oryza)",TRUE,TRUE,FALSE,TRUE,FALSE,1,0.1214,0.1309,0.1307
+"Oryza rufipogon","Oryza","Poaceae (Oryza)",TRUE,TRUE,FALSE,TRUE,FALSE,2,0.1154,0.0529,0.0605
+"Oryza sativa","Oryza","Poaceae (Oryza)",TRUE,TRUE,FALSE,TRUE,FALSE,87,0.0971,0.1607,0.096
+"Parnassia palustris","Parnassia","Other/Remaining",FALSE,FALSE,FALSE,TRUE,TRUE,4,0.4295,0.4426,0.4795
+"Phaseolus vulgaris","Phaseolus","Fabaceae",FALSE,FALSE,FALSE,TRUE,TRUE,176,0.304,0.3499,0.3379
+"Phelipanche ramosa","Phelipanche","Other/Remaining",FALSE,FALSE,FALSE,TRUE,TRUE,76,0.6034,0.6081,0.5723
+"Pisum sativum","Pisum","Fabaceae",FALSE,FALSE,FALSE,TRUE,TRUE,5,0.5962,0.6503,0.6179
+"Quercus robur","Quercus","Other/Remaining",FALSE,FALSE,FALSE,TRUE,TRUE,30,0.5342,0.5685,0.5843
+"Raphanus sativus","Raphanus","Brassicaceae/Brassica",FALSE,FALSE,TRUE,TRUE,TRUE,203,0.1894,0.1235,0.1363
+"Rhinanthus glacialis","Rhinanthus","Other/Remaining",FALSE,FALSE,FALSE,TRUE,TRUE,4,0.512,0.309,0.3693
+"Rorripa sylvestris","Rorripa","Other/Remaining",FALSE,FALSE,FALSE,TRUE,TRUE,2,0.1656,0.1631,0.1422
+"Scabiosa lucida","Scabiosa","Other/Remaining",FALSE,FALSE,FALSE,TRUE,TRUE,4,0.4535,0.3352,0.411
+"Sinapis arvensis","Sinapis","Brassicaceae/Brassica",FALSE,FALSE,TRUE,TRUE,TRUE,3,0.1421,0.0795,0.0875
+"Solanum lycopersicum","Solanum","Other/Remaining",FALSE,FALSE,FALSE,TRUE,TRUE,28,0.3198,0.2616,0.344
+"Vicia villosa","Vicia","Fabaceae",FALSE,FALSE,FALSE,TRUE,TRUE,2,0.449,0.67,0.6651

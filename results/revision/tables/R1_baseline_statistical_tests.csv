@@ -1,0 +1,9 @@
+Model,Baseline,Model_mean_JSD,Baseline_mean_JSD,Delta_JSD,N_model_wins,N_species,Pct_wins,Test,P_value
+HD-KNN (tuned),Global Mean,0.2757,0.418,0.1422,51,61,83.6,paired one-sided Wilcoxon; model JSD < baseline JSD,1.147e-08
+HD-KNN (tuned),Family/group Mean,0.2757,0.3116,0.0359,38,61,62.3,paired one-sided Wilcoxon; model JSD < baseline JSD,0.01424
+HD-KNN (tuned),Euclidean KNN (k=5),0.2757,0.3021,0.0263,36,61,59,paired one-sided Wilcoxon; model JSD < baseline JSD,0.03245
+HD-GPR (tuned),Global Mean,0.2805,0.418,0.1375,49,61,80.3,paired one-sided Wilcoxon; model JSD < baseline JSD,8.856e-08
+HD-GPR (tuned),Family/group Mean,0.2805,0.3116,0.0311,39,61,63.9,paired one-sided Wilcoxon; model JSD < baseline JSD,0.06302
+HD-SVR (tuned),Global Mean,0.2989,0.418,0.1191,46,61,75.4,paired one-sided Wilcoxon; model JSD < baseline JSD,9.576e-07
+HD-SVR (tuned),Family/group Mean,0.2989,0.3116,0.0127,37,61,60.7,paired one-sided Wilcoxon; model JSD < baseline JSD,0.1643
+HD-KNN (k=5 fixed),Permuted HD-KNN (100 perms),0.2695,0.4562,0.1867,100,100,100,conservative empirical permutation p; (0+1)/(100+1),0.0099

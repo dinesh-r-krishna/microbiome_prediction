@@ -1,0 +1,10 @@
+Model,Type,Mean_JSD,SD_JSD,N_species,Note
+Global Mean (LOO),Baseline,0.418,0.0944,61,Predicts column-wise mean of 60 training species
+All-Neighbour KNN (k=60),Baseline,0.418,0.0944,61,HD-KNN with k=N-1; identical to Global Mean: TRUE
+Family/group Mean (LOO),Baseline,0.3116,0.1342,61,Mean of same predefined family/group; Other contains sparse non-Brassicaceae/non-Poaceae/non-Fabaceae species
+Euclidean KNN (k=5),Baseline,0.3021,0.2068,61,Euclidean distance on raw ITS features; k=5 fixed
+"HD-KNN (k=5, fixed)",Sanity check,0.2695,0.179,61,"Unpermuted HD-KNN k=5, no tuning; validates our LOO implementation"
+"Permuted HD-KNN (null, k=5)",Null,0.4562,NA,61,"empirical p = 0.0099; 100 permutations; k=5 fixed, not tuned"
+"HD-KNN (tuned, manuscript)",Manuscript,0.2757,0.1712,61,From bmr_22052025.RData; nested CV tuned k
+"HD-GPR (tuned, manuscript)",Manuscript,0.2805,0.18,61,From bmr_22052025.RData; Hamming-kernel GP
+"HD-SVR (tuned, manuscript)",Manuscript,0.2989,0.1935,61,From bmr_22052025.RData; Hamming-kernel SVM

@@ -1,0 +1,13 @@
+data_source,sample_count,notes
+Raw OTU table (Subset1-All_studies_merged_16S_table-FINAL-V4-MiSeq-filtered.txt),1531,"Total sample columns in the merged 16S table before any filtering. Includes all studies and all plant species represented in the sequencing run, including species not used in the prediction framework."
+Samples after species-level filtering (manuscript N),1151,"Samples retained after restricting to the 61 plant species with available ITS-derived host relatedness data. Filter applied in data_preparation.R line ~58: target = target[which(target$grouping %in% unique(align_df$species)),]. Confirmed: dim(X) = 61 x 813 implying 61 unique species."
+Difference (excluded samples),380,"Samples from plant species not covered by the ITS alignment (align_df). These species lacked a phylogenetic position in the host relatedness framework and could not be used as training/test cases. They are retained in the raw OTU table but excluded from all analyses."
+Brassica species count,15,"Number of unique plant species in the Brassica group used in analyses."
+Poaceae species count,24,"Number of unique plant species in the Poaceae group. Includes 18 Oryza sativa variants/accessions — confirming a strong Oryza bias within this family group."
+Oryza species/accessions within Poaceae,18,"18 of the 24 Poaceae entries are Oryza sativa (species or accession level). This represents 75% of Poaceae entries and 29.5% of all 61 species — an important imbalance to report for Reviewer concern about Poaceae/Oryza overrepresentation."
+Fabaceae species count,5,"Number of unique plant species in the Fabaceae group."
+Remaining species count,22,"Plant species not classified as Brassica, Poaceae, or Fabaceae."
+Total species in prediction framework,61,"61 = 15 + 24 + 5 + 22 - 5 (Remaining may overlap). Confirmed: dim(Y) = 61 x 372."
+dim(X) confirmed,61x813,"Feature matrix: 61 plant species x 813 ITS-derived sequence features (normalised Hamming distance columns)."
+dim(Y) confirmed,61x372,"Target matrix: 61 plant species x 372 OTUs (post-CV-filter, CSS-normalised species-level means)."
+Recommended manuscript statement,,"The raw OTU table comprised 11739 OTUs across 1531 samples spanning multiple plant species. After restricting to the 61 plant species with available ITS sequence data (required to compute host relatedness features), 1151 samples were retained for analysis. The remaining 380 samples from species without ITS data were excluded from model training and evaluation."
